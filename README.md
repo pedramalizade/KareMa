@@ -49,7 +49,6 @@ KareMa/
 │       ├── Views/                
 │       ├── ViewModels/           
 │       └── wwwroot/                        
-
 ---
 ## ⭐ Core Features
 ### 👤 Role-Based System
